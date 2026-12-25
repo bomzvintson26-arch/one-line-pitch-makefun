@@ -1,3 +1,12 @@
+// A bounty hunter pitch built on composure instead of pursuit.
+// Calm confidence becomes the character's sharpest tool here.
+// The brief matters more than bravado or noisy chasing.
+// Shipping reliable work turns reputation into the real magnet.
+// Escrow approaching the hunter flips the expected chase.
+// Professional restraint contrasts with the dramatic job title.
+// Every phrase supports a composed, dependable working style.
+// No wasted motion, no panic, and no empty promises.
+// One compact sentence carries competence, humor, and swagger.
 // Entry: a one-line pitch for a bounty hunter who stays calm.
 // Instead of chasing work, the speaker reads each brief carefully.
 // The pitch stresses shipping code rather than talking big.
